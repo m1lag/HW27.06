@@ -1,0 +1,14 @@
+C:\Users\Acer\source\repos\HW27.06\HW27.06\bin\Debug\net8.0\HW27.06.exe
+C:\Users\Acer\source\repos\HW27.06\HW27.06\bin\Debug\net8.0\HW27.06.deps.json
+C:\Users\Acer\source\repos\HW27.06\HW27.06\bin\Debug\net8.0\HW27.06.runtimeconfig.json
+C:\Users\Acer\source\repos\HW27.06\HW27.06\bin\Debug\net8.0\HW27.06.dll
+C:\Users\Acer\source\repos\HW27.06\HW27.06\bin\Debug\net8.0\HW27.06.pdb
+C:\Users\Acer\source\repos\HW27.06\HW27.06\obj\Debug\net8.0\HW27.06.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\source\repos\HW27.06\HW27.06\obj\Debug\net8.0\HW27.06.AssemblyInfoInputs.cache
+C:\Users\Acer\source\repos\HW27.06\HW27.06\obj\Debug\net8.0\HW27.06.AssemblyInfo.cs
+C:\Users\Acer\source\repos\HW27.06\HW27.06\obj\Debug\net8.0\HW27.06.csproj.CoreCompileInputs.cache
+C:\Users\Acer\source\repos\HW27.06\HW27.06\obj\Debug\net8.0\HW27.06.dll
+C:\Users\Acer\source\repos\HW27.06\HW27.06\obj\Debug\net8.0\refint\HW27.06.dll
+C:\Users\Acer\source\repos\HW27.06\HW27.06\obj\Debug\net8.0\HW27.06.pdb
+C:\Users\Acer\source\repos\HW27.06\HW27.06\obj\Debug\net8.0\HW27.06.genruntimeconfig.cache
+C:\Users\Acer\source\repos\HW27.06\HW27.06\obj\Debug\net8.0\ref\HW27.06.dll
